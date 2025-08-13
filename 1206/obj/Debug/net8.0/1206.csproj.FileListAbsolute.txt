@@ -1,0 +1,14 @@
+C:\Users\426128624\Documents\1206\bin\Debug\net8.0\1206.exe
+C:\Users\426128624\Documents\1206\bin\Debug\net8.0\1206.deps.json
+C:\Users\426128624\Documents\1206\bin\Debug\net8.0\1206.runtimeconfig.json
+C:\Users\426128624\Documents\1206\bin\Debug\net8.0\1206.dll
+C:\Users\426128624\Documents\1206\bin\Debug\net8.0\1206.pdb
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.AssemblyInfoInputs.cache
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.AssemblyInfo.cs
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.csproj.CoreCompileInputs.cache
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.dll
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\refint\1206.dll
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.pdb
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\1206.genruntimeconfig.cache
+C:\Users\426128624\Documents\1206\obj\Debug\net8.0\ref\1206.dll
